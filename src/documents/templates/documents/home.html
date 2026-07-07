@@ -1,0 +1,10 @@
+{% extends 'documents/base.html' %}
+
+{% block content %}
+  <h1>æ­¡è?ä½¿ç”¨ ?—ç?å¤§ç„¡äººæ?ç¤?ç®¡ç?ç³»çµ±</h1>
+  <p>è«‹å?ä¸Šæ–¹?¸å–®?¸æ??ä?ï¼?/p>
+  <ul>
+    <li><a href="{% url 'generate_page' %}">?ªå??¢ç??¬æ?ï¼ˆGeminiï¼?/a></li>
+    <li><a href="{% url 'documents_list' %}">æª¢è??¬æ?ç´€??/a></li>
+  </ul>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends 'documents/base.html' %}
+
+{% block content %}
+  <h2>?¨Ê?Á¥Ä??/h2>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>?ºÊ?Â≠óË?</th><th>‰∏ªÊó®</th><th>Âª∫Á??ÇÈ?</th><th>?ç‰?</th></tr>
+    </thead>
+    <tbody>
+      {% for d in docs %}
+        <tr>
+          <td>{{ d.id }}</td>
+          <td>{{ d.doc_number }}</td>
+          <td><a href="{% url 'document_detail' d.id %}">{{ d.subject }}</a></td>
+          <td>{{ d.created_at }}</td>
+          <td>
+            <a href="{% url 'export_document' d.id %}?format=pdf">‰∏ãË? PDF</a>
+          </td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="5">Â∞öÁÑ°?¨Ê?Á¥Ä??/td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends 'documents/base.html' %}
+
+{% block content %}
+  <h2>å°ˆæ??‡ä»¶?‡éƒ¨ç½²æ?å­?/h2>
+
+  <section>
+    <h3>å¿«é€Ÿä???/h3>
+    <ol>
+      <li>å»ºç??›æ“¬?°å?ï¼?code>python -m venv .venv</code></li>
+      <li>?Ÿå??›æ“¬?°å?ï¼šWindows PowerShell: <code>.venv\Scripts\Activate.ps1</code></li>
+      <li>å®‰è??¸ä?ï¼?code>pip install -r requirements.txt</code></li>
+      <li>?·è??·ç§»ï¼?code>python manage.py migrate</code></li>
+      <li>å»ºç?ç®¡ç??…å¸³?Ÿï?<code>python manage.py createsuperuser</code></li>
+      <li>?Ÿå??‹ç™¼ä¼ºæ??¨ï?<code>python manage.py runserver</code></li>
+    </ol>
+  </section>
+
+  <section>
+    <h3>?°å?è®Šæ•¸</h3>
+    <ul>
+      <li><strong>GOOGLE_API_KEY</strong>ï¼šç”¨??Gemini API ?¼å«??/li>
+      <li><strong>DJANGO_SECRET_KEY</strong>ï¼ˆé¸å¡«ï?ï¼šå¯?¨æ–¼?Ÿç”¢?°å???/li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>ç³»çµ±?¸ä?ï¼ˆWeasyPrintï¼?/h3>
+    <p>?¥è??¨æœ¬æ©Ÿç”¢??PDFï¼Œé?å®‰è?ç³»çµ±?½å?åº«ï?<code>pango</code>??code>cairo</code>??code>gobject</code> ç­‰ï?å¹³å°å·®ç•°å¤§ï?è«‹å???WeasyPrint å®˜æ–¹?‡ä»¶ï¼‰ã€?/p>
+  </section>
+
+  <section>
+    <h3>Gemini API æ³¨æ?äº‹é?</h3>
+    <p>?®å?ç¨‹å?ä½¿ç”¨ <code>google-generativeai</code> å¥—ä»¶ï¼ˆå·²è¢«æ?ç¤ºç‚º deprecatedï¼‰ã€‚å»ºè­°å?ç´šè‡³ <code>google.genai</code>??/p>
+  </section>
+
+  <section>
+    <h3>å°ˆæ??‡ä»¶ï¼ˆSETUP.mdï¼?/h3>
+    {% if md_content %}
+      <pre style="white-space:pre-wrap">{{ md_content }}</pre>
+    {% else %}
+      <p>å°šç„¡ SETUP.md æª”æ?ï¼Œè?å»ºç? docs/SETUP.md ä»¥è??…è©³ç´°éƒ¨ç½²æ?ç¨‹ã€?/p>
+    {% endif %}
+  </section>
+
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends 'documents/base.html' %}
+
+{% block content %}
+  <h2>{{ doc.subject }}</h2>
+  <p><strong>?¼æ?å­—è?ï¼?/strong>{{ doc.doc_number }}</p>
+  <p><strong>é¡žå?ï¼?/strong>{{ doc.doc_type }}</p>
+  <h3>èªªæ?</h3>
+  <div>
+    {% for p in doc.description %}
+      <p>{{ p }}</p>
+    {% endfor %}
+  </div>
+  <p>
+    <a href="{% url 'export_document' doc.id %}?format=pdf">ä¸‹è? PDF</a>
+  </p>
+{% endblock %}

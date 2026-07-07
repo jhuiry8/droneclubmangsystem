@@ -1,0 +1,21 @@
+{% extends 'documents/base.html' %}
+
+{% block content %}
+  <h2>ä½¿ç”¨ Gemini å°‡ç™½è©±è??å…¬??/h2>
+  <form id="generate-form">
+    <label for="text">è«‹è¼¸?¥ç™½è©±èªª?ï?</label><br>
+    <textarea id="text" name="text" rows="8" cols="80"></textarea><br>
+    <button type="submit">?¢ç??¬æ?</button>
+  </form>
+
+  <div id="result" style="display:none; margin-top:16px;">
+    <h3>?¢ç?çµæ?</h3>
+    <p><strong>ä¸»æ—¨ï¼?/strong><span id="res-subject"></span></p>
+    <div id="res-descriptions"></div>
+    <p>
+      <a id="download-pdf" href="#">ä¸‹è? PDF</a> |
+      <a id="download-docx" href="#">ä¸‹è? DOCX</a>
+    </p>
+  </div>
+
+{% endblock %}

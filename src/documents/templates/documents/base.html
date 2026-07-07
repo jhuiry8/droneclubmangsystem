@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>?—ç?å¤§ç„¡äººæ?ç¤?ç®¡ç?ç³»çµ±</title>
+    <link rel="stylesheet" href="/static/core/css/style.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="{% url 'home' %}">é¦–é?</a> |
+          <a href="{% url 'documents_list' %}">?¬æ?ç´€??/a> |
+          <a href="{% url 'generate_page' %}">å»ºç??¬æ?ï¼ˆè‡ª?•å?ï¼?/a> |
+          <a href="{% url 'docs' %}">?‡ä»¶?‡éƒ¨ç½²æ?å­?/a>
+      </nav>
+    </header>
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+    <footer>
+      <small>NTU Drone Club ??ç³»çµ±</small>
+    </footer>
+    <script src="/static/core/js/generate.js"></script>
+  </body>
+</html>

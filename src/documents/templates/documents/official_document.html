@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ subject }}</title>
+    <style>
+      body { font-family: "Noto Sans CJK TC", "Arial", sans-serif; line-height:1.6; }
+      h1 { text-align: center; }
+      .section { margin-bottom: 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>{{ subject }}</h1>
+    <div class="section">
+      {% for p in descriptions %}
+        <p>{{ p }}</p>
+      {% endfor %}
+    </div>
+  </body>
+</html>
